@@ -18,7 +18,6 @@ Example D* Lite implementation:
 
 https://github.com/palmieri/srl_dstar_lite
 
-Debug tf and scan info stuff:
+ROS Navigation Stack for X-WAM
 
-http://answers.ros.org/question/195175/waiting-on-transform-from-base_footprint-to-map-to-become-available-before-running-costmap-tf-error/
-
+https://code.google.com/archive/p/summit-xl-ros-stack/
