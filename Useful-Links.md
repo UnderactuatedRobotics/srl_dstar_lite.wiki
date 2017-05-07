@@ -1,0 +1,15 @@
+ROS Cheat Sheet:
+
+http://www.tedusar.eu/files/summerschool2013/ROScheatsheet.pdf
+
+Writing A Global Planner As Plugin
+
+http://wiki.ros.org/navigation/Tutorials/Writing%20A%20Global%20Path%20Planner%20As%20Plugin%20in%20ROS 
+
+ROS Navigation Basics (Tutorial for Indigo)
+
+http://www.clearpathrobotics.com/assets/guides/ros/ROS%20Navigation%20Basics.html
+
+carrot_planner.cpp
+
+http://docs.ros.org/hydro/api/carrot_planner/html/carrot__planner_8cpp_source.html
