@@ -13,3 +13,7 @@ http://www.clearpathrobotics.com/assets/guides/ros/ROS%20Navigation%20Basics.htm
 carrot_planner.cpp
 
 http://docs.ros.org/hydro/api/carrot_planner/html/carrot__planner_8cpp_source.html
+
+Example D* Lite implementation:
+
+https://github.com/palmieri/srl_dstar_lite
