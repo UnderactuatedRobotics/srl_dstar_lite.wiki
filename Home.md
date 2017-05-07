@@ -10,5 +10,6 @@ What we've found so far:
 
 5. type 'roscd' to get into the ros directory. the ros directory is '/opt/ros/kinetic'
 
+6. The launch scripts are in the 'shared' folder
 
 
