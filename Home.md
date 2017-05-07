@@ -8,7 +8,7 @@ What we've found so far:
 
 4. To confirm we are using Ros version Kinetic, type 'rosversion -d'
 
-5. type 'roscd' to get into the ros directory
+5. type 'roscd' to get into the ros directory. the ros directory is '/opt/ros/kinetic'
 
 
 
