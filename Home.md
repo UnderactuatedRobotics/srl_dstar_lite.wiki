@@ -12,4 +12,6 @@ What we've found so far:
 
 6. The launch scripts are in the 'shared' folder
 
+7. Make sure to turn off '3D Acceleration' in the VM. Do this in setting -> display
+
 
