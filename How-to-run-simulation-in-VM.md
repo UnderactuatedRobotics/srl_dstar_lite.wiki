@@ -24,11 +24,7 @@ sim-domain.pddl has the definitions of locations tasks
 
 sim-map.yaml maps name to coordinates and loaded into ros param server
 
-## script folder:
-
-look at achieve-sim-goals
-
-##For editing the map, look at the launch file.
+For editing the map, look at the launch file.
 
 Manually add walls under <!-- Walls -->
 
@@ -37,6 +33,10 @@ Also need to edit the section under <load up the truth map>
 sim-grid.yaml and sim-grid.png
 
 note: look at map-server documentation
+
+## script folder:
+
+look at achieve-sim-goals
 
 ## Run with own plugin
 
