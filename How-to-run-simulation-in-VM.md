@@ -1,2 +1,2 @@
 1. Update vm
-'$ update-vm'
+`$ update-vm`
