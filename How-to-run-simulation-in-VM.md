@@ -26,9 +26,11 @@ sim-map.yaml maps name to coordinates and loaded into ros param server
 
 For editing the map, look at the launch file.
 
-Manually add walls under <!-- Walls -->
+Manually add walls under 
+`<!-- Walls -->`
 
-Also need to edit the section under <load up the truth map>
+Also need to edit the section under 
+`<!-- load up the truth map -->`
 
 sim-grid.yaml and sim-grid.png
 
