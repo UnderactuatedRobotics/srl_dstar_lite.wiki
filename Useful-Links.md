@@ -21,3 +21,7 @@ https://github.com/palmieri/srl_dstar_lite
 ROS Navigation Stack for X-WAM
 
 https://code.google.com/archive/p/summit-xl-ros-stack/
+
+**First successful example using SLAM map for navigation in Gazebo**:
+http://wiki.ros.org/evarobot_slam/Tutorials/indigo/SLAM%20with%20Evarobot%20in%20Gazebo
+http://wiki.ros.org/evarobot_navigation/Tutorials/indigo/Navigation%20of%20the%20Evarobot%20in%20Gazebo
