@@ -1,3 +1,5 @@
+# Run Simulation and Make Robot Move
+
 1. update vm
 
 `$ update-vm`
@@ -12,9 +14,9 @@
 
 Note: Anything under managed folder - Don't make any change!!!
 
-To look at more details:
+# To look at more details:
 
-data folder:
+## data folder:
 
 sim-domain.pddl has the definitions of locations tasks
 
@@ -22,11 +24,11 @@ sim-domain.pddl has the definitions of locations tasks
 
 sim-map.yaml maps name to coordinates and loaded into ros param server
 
-script folder:
+## script folder:
 
 look at achieve-sim-goals
 
-For editing the map, look at the launch file.
+##For editing the map, look at the launch file.
 
 Manually add walls under <!-- Walls -->
 
@@ -34,9 +36,24 @@ Also need to edit the section under <load up the truth map>
 
 sim-grid.yaml and sim-grid.png
 
-look at map-server documentation
+note: look at map-server documentation
 
-Later, launch file will take parameter of the domain (wait for TA)
+## Run with own plugin
 
-create own catkin_ws folder with plugin
+See tutorial:
+
+http://wiki.ros.org/navigation/Tutorials/Writing%20A%20Global%20Path%20Planner%20As%20Plugin%20in%20ROS
+
+Add this line to launch file
+
+`<param name="base_global_planner" value="global_planner/GlobalPlanner"/>`
+
+This will use the pre-written global_planner plugin
+
+Later, TA will modify launch file which takes parameter of the domain (wait for TA)
+
+In order to make our own launch file, map, plugin, copy things we need to modify out of the managed folder.
+
+Ideally, create own catkin_ws folder with plugin.
+
 
