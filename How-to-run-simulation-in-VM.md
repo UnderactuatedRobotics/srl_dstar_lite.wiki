@@ -50,12 +50,19 @@ Add this line to launch file
 
 `<param name="base_global_planner" value="global_planner/GlobalPlanner"/>`
 
-This will use the pre-written global_planner plugin
+This will use the pre-written global_planner plugin:
+
+https://github.com/ros-planning/navigation/tree/kinetic-devel/global_planner
+
+When we write our own plugin, it's easier to look at the default navfn planner, which uses the A* algorithm:
+
+https://github.com/ros-planning/navigation/tree/kinetic-devel/navfn
 
 Later, TA will modify launch file which takes parameter of the domain (wait for TA)
 
 In order to make our own launch file, map, plugin, copy things we need to modify out of the managed folder.
 
 Ideally, create own catkin_ws folder with plugin.
+
 
 
