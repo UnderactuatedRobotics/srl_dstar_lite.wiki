@@ -37,3 +37,6 @@ First successful example using SLAM map for navigation in Gazebo:
 http://wiki.ros.org/evarobot_slam/Tutorials/indigo/SLAM%20with%20Evarobot%20in%20Gazebo
 
 http://wiki.ros.org/evarobot_navigation/Tutorials/indigo/Navigation%20of%20the%20Evarobot%20in%20Gazebo
+
+Get vim Highlight syntax for ROS launch
+https://gist.github.com/jbohren/5964014
